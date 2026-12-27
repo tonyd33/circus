@@ -34,8 +34,8 @@
     "ioredis": "^5.10.1",
     "pino": "^10.3.1",
     "zod": "^4.3.6",
-    "commander": "^14.0.3",
-    "@commander-js/extra-typings": "^14.0.0",
+    "commander": "^15.0.0",
+    "@commander-js/extra-typings": "^15.0.0",
     "@octokit/app": "^16.1.2",
     "@octokit/auth-app": "^8.2.0",
     "@octokit/webhooks": "^14.2.0"
